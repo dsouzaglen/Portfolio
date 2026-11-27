@@ -38,6 +38,19 @@ I hold a **BCA (2021–2024)** from St. Aloysius (Deemed to be University), Mang
 - **SOC Simulation: Brute-Force Detector** — a Python-based security tool that simulates brute-force detection using entropy scoring, dictionary analysis, and log investigation.
 - **Cryptographic File Storage** — a secure file-storage concept using AES encryption and role-based access control to protect sensitive data at rest.
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://dsouzaglen.github.io/Glen_portfolio/"><img src="./thumb-brute-force.svg" width="100%" alt="SOC Simulation: Brute-Force Detector — Python, entropy scoring, dictionary analysis, log investigation" /></a><br />
+      <strong>SOC Simulation: Brute-Force Detector</strong> · <a href="https://dsouzaglen.github.io/Glen_portfolio/">Live portfolio</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://dsouzaglen.github.io/Glen_portfolio/"><img src="./thumb-crypto-storage.svg" width="100%" alt="Cryptographic File Storage — AES encryption at rest, role-based access control" /></a><br />
+      <strong>Cryptographic File Storage</strong> · <a href="https://dsouzaglen.github.io/Glen_portfolio/">Live portfolio</a>
+    </td>
+  </tr>
+</table>
+
 ## Tech stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
@@ -77,7 +90,7 @@ streamlit run app.py
 
 Update `index.html` to change the biography, skills, credentials, projects, contact information, styling, and animations.
 
-**[Visit my portfolio ↗](https://dsouzaglen.github.io/Glen_portfolio/)**
+[![Visit my portfolio — Glen Jude Dsouza, SOC Analyst (L1)](./visit-portfolio.svg)](https://dsouzaglen.github.io/Glen_portfolio/)
 
 ![Animated SOC divider](./soc-divider.svg)
 
